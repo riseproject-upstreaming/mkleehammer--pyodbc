@@ -6,7 +6,7 @@
 name: Build the release artifacts
 
 # include "workflow_dispatch" so this workflow can be run manually from the Actions portal
-on: [workflow_dispatch]
+on: [pull_request, workflow_dispatch]
 
 jobs:
   build_sdist:
