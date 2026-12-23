@@ -137,6 +137,7 @@ jobs:
 
   build_macos_x86_wheels:
     name: Build wheels on macOS x86_64
+    if: false
     runs-on: macos-15-intel
 
     steps:
@@ -159,6 +160,7 @@ jobs:
 
   build_macos_arm64_wheels:
     name: Build wheels on macOS ARM64
+    if: false
     runs-on: macos-15
 
     steps:
